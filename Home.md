@@ -23,4 +23,4 @@ FROM ubuntu:16.04
 RUN apt-get update && apt-get install -y make python
 
 COPY --from=builder /build/esp-open-sdk/xtensa-lx106-elf /opt/xtensa-lx106-elf
-ENV PATH /opt/xtensa-lx106-elf/bin:$PATH``
+ENV PATH /opt/xtensa-lx106-elf/bin:$PATH
